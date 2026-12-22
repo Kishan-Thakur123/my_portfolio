@@ -1,0 +1,1 @@
+Add your profile photo in this folder and name it profile.jpg. Then replace the photo-placeholder div in index.html with: <img class="profile-photo" src="images/profile.jpg" alt="Kishan Thakur"> and add object-fit styling in style.css.
