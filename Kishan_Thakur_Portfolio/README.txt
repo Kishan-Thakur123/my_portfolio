@@ -1,4 +1,4 @@
-KISHAN RAJ THAKUR — PORTFOLIO WEBSITE
+KISHAN THAKUR — PORTFOLIO WEBSITE
 
 Files:
 - index.html: website content
